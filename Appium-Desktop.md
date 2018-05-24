@@ -1,7 +1,7 @@
 #### 
 
 ```python
-vi ~/.bash_profile
+$ vi ~/.bash_profile
 ```
 
 ```python
