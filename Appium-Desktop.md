@@ -1,4 +1,17 @@
-# Appium Desktop
+#### 
+
+```python
+vi ~/.bash_profile
+```
+
+```python
+export JAVA_HOME=/Library/Java/JavaVirtualMachines/jdk1.8.0_172.jdk/Contents/Home
+export ANDROID_HOME=/Users/cell/Library/Android/sdk
+export PATH=$PATH:$ANDROID_HOME/tools:$ANDROID_HOME/platform-tools
+```
+
+
+#### Appium Desktop
 
 ```python
 {
@@ -13,7 +26,7 @@
 }
 ```
 
-# Error starting Appium server: listen EADDRINUSE 0.0.0.0:4723 에러 발생 시
+##### Error starting Appium server: listen EADDRINUSE 0.0.0.0:4723 에러 발생 시
 
 ```python
 $ sudo lsof -PiTCP -sTCP:LISTEN
