@@ -6,5 +6,4 @@
 
 #### Appium 설치 관련
 * http://automate-apps.com/download-and-install-appium-on-mac-os-via-terminal/
-<p>
 * https://blog.danielgempesaw.com/post/109667790561/zero-to-appium-on-a-new-yosemite-box
