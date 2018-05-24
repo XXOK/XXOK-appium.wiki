@@ -108,5 +108,7 @@ Make note of the SDK Folder path, will help in setting to ANDROID_HOME into envi
   OR 
 * Install Community Edition of `Intellij IDEA` from [here](https://www.jetbrains.com/idea/download/#section=mac)
 
-Reference
+---
+
+# Reference
 https://github.com/pr4bh4sh/VodQa_MobileAutomationWorkShop/wiki/Appium-Mac-Installation
