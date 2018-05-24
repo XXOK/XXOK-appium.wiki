@@ -1,4 +1,4 @@
-#### 
+#### Add Environment Variables
 
 ```python
 $ vi ~/.bash_profile
