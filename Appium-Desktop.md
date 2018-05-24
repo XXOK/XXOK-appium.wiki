@@ -1,5 +1,6 @@
 # Appium Desktop
 
+```python
 {
   "appPackage": "com.chbreeze.jikbang4a",
   "appActivity": "MainActivity",
@@ -10,9 +11,19 @@
   "fullReset": "False",
   "noReset": "True"
 }
+```
 
 # Error starting Appium server: listen EADDRINUSE 0.0.0.0:4723 에러 발생 시
+
+```python
 sudo lsof -PiTCP -sTCP:LISTEN
+```
+
+```python
 COMMAND     PID USER   FD   TYPE             DEVICE SIZE/OFF NODE NAME
 node      59006 cell   11u  IPv4 0x7cd7981be40308d1      0t0  TCP *:4723 (LISTEN)
+```
+
+```python
 kill -9 {PID}
+```
