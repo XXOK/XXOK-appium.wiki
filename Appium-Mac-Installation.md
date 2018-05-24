@@ -74,7 +74,7 @@ Make note of the SDK Folder path, will help in setting to ANDROID_HOME into envi
 ![screenshot](https://raw.githubusercontent.com/saikrishna321/VodQa_MobileAutomationWorkShop/master/screenshots/15.png)
 
 ## Appium Installation
-* Open the command prompt or terminal and type `npm install -g appium@beta` to install appium globally.
+* Open the command prompt or terminal and type `npm install -g appium` or `sudo npm install -g appium` to install appium globally.
 * Wait for installation to be completed successfully
 * Check whether Appium is installed properly from command prompt through `appium --version` command.
 
