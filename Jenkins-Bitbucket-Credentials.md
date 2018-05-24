@@ -83,6 +83,11 @@ $ pyenv install -list
 $ pyenv install 3.6.5
 ```
 ---
+<img width="1258" alt="2018-05-24 5 56 20" src="https://user-images.githubusercontent.com/32926560/40475176-e2aa8ca8-5f7b-11e8-9980-4a450659eafa.png">
+
+#### jenkins Android SDK PATH 값 지정
+
+---
 ![build_trigger](https://user-images.githubusercontent.com/32926560/40041376-b23cf71a-5858-11e8-8300-878fb545e359.png)
 
 #### Build When a change is pushed to Bitbucket 을 체크 합니다.
