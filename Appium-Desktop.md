@@ -1,0 +1,18 @@
+# Appium Desktop
+
+{
+  "appPackage": "com.chbreeze.jikbang4a",
+  "appActivity": "MainActivity",
+  "platformName": "Android",
+  "platformVersion": "7.1.1",
+  "deviceName": "emulator-5554",
+  "app": "/Users/cell/zigbang_app_monitoring/apps/zigbang_play_release_4.13.30(315).apk",
+  "fullReset": "False",
+  "noReset": "True"
+}
+
+# Error starting Appium server: listen EADDRINUSE 0.0.0.0:4723 에러 발생 시
+sudo lsof -PiTCP -sTCP:LISTEN
+COMMAND     PID USER   FD   TYPE             DEVICE SIZE/OFF NODE NAME
+node      59006 cell   11u  IPv4 0x7cd7981be40308d1      0t0  TCP *:4723 (LISTEN)
+kill -9 {PID}
