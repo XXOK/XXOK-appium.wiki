@@ -1,7 +1,3 @@
-------
-### **Never EVER EVER EVER sudo install anything!!! It will make all our lives harder, trust me!**
-------
-
 ## Install XCODE
 * Install Xcode or Upgrade to 9.X
 * Goto the Mac Appstore and search for Xcode and click the Get button.
