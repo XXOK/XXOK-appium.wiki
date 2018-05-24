@@ -31,10 +31,11 @@ If the version is less than 1.8 or the command is not recognized you need to ins
 * Click the Continue button.
 * Click the Install button.
 
-## Install Node.js
+## Install Node.js 9.10.0 version
 노드 버전 10이상부터 버그 발생, 9버전으로 다운받자
 * https://nodejs.org/download/release/v9.10.0/
-(본문)
+
+## Install Node.js(본문)
 * Open a terminal and run `brew install node`
 * Test install by running `npm --version`. Verify version 5.X.X or greater is returned.
 * Test Node is installed by running $ node -v. Verify version 8.X.X or greater is returned.
